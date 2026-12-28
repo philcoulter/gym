@@ -1,2 +1,2 @@
-# Runner's Training Hub
+# My Fitness Hub
 
